@@ -1,0 +1,6 @@
+{
+  "name": "Red Bird Arcade",
+  "description": "Jogo 2D arcade moderno, altamente polido com física fluida, efeitos visuais, áudio procedural e progressão de desafio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
