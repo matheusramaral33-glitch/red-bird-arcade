@@ -4,7 +4,8 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
-  return {
+ return {
+    base: '/red-bird-arcade/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
